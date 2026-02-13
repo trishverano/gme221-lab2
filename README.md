@@ -14,3 +14,9 @@ The final output is exported as a GeoJSON file for visualization in QGIS. ---
 ## Outputs 
 - GeoJSON file: `output/dominant_residential.geojson` 
 - Visualization in QGIS 
+## Reflection
+In PostGIS, geometry is stored as a spatial data type inside a database. It exists as structured data that can be indexed and queried using SQL. When the same geometry is loaded into GeoPandas, it is converted into Shapely objects inside a GeoDataFrame. This means PostGIS focuses on storage and management, while GeoPandas focuses on representation and manipulation in Python.
+
+This step is considered Input (IO) because we only transferred data from one format to another. No intersection, area calculation, or classification was performed. According to Lecture 3, algorithms follow an Input–Process–Output structure. In this stage, we only handled the Input — preparing geometry and attributes so they can be used later in the Process stage.
+
+The geometry and attribute components remained the same, but their representation changed from database format to Python objects. The analysis has not started yet — we only prepared the data for computation.
